@@ -3,3 +3,4 @@
 !/PKGBUILD
 !/*.patch
 .git
+*.tar.zst
